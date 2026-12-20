@@ -1,0 +1,44 @@
+# Step 00 — Stockroom readiness check
+
+[My fork](https://github.com/Aanay555/learn-mcp) · Branch `main` · [Step instructions](README.md)
+
+## My Windows setup
+
+| Tool | Version observed |
+| --- | --- |
+| Node.js | v24.24.0 |
+| npm | 11.21.3 |
+| Git | 2.56.1.windows.2 |
+| Cloudflare CLI | 1.1.0 |
+| OpenCode CLI | 1.19.6 |
+| Claude Code CLI | 2.1.337 (installed) |
+
+PowerShell blocked the unsigned npm and npx scripts. I used `npm.cmd` and `npx.cmd` without changing the execution policy. OpenCode ran `npx.cmd --no-install cf --version` in my fork. The CLI will let my agent run local Worker development commands and request approval for deployment.
+
+## Readiness checks
+
+| Check | Passed? | What I read |
+| --- | --- | --- |
+| 1. Git and GitHub | Pending | Step 00 §1 and my Git output. I verified the fork remotes and branch. I still need to review the diff, describe the change, commit, tag, push and verify both on GitHub. |
+| 2. Terminal | Yes, using OpenCode | Step 00 §2 and my terminal output. STOCKROOM_ENV printed dev in the original PowerShell session and was blank in a separately opened window because I set it only for that process. |
+| 3. Reading TypeScript | Yes, after practice | Step 00 §3 and guided examples. The integer validator rejects 2.5 before fetch. I practised predicting the exact message, including the HTTP status. |
+| 4. HTTP, JSON and APIs | Yes | Step 00 §4 and the GitHub API response. I found 200 OK, application/json with UTF-8 encoding, and main as the default branch. A missing repository would return 404. |
+| 5. SQL basics | Yes, after practice | Step 00 §5 and guided examples. The filter removes order 12 before grouping. Karachi Foods has sales of 500. orders.customer_id references customers.id. |
+| 6. Keeping secrets safe | Yes | Step 00 §6 and the .gitignore rules. Local secrets belong in .dev.vars. I use placeholders in .dev.vars.example and rotate exposed keys immediately. |
+| 7. Working with Claude | Partial | Step 00 §7 and the zero-cost workflow excerpts. Claude proposed a plan and explained its access. I invoked build-mcp-server and identified remote Streamable HTTP. Claude could read project context but could not access my Windows folder. OpenCode handled local work. Final history review is pending. |
+
+## Agent permissions and evidence
+
+I followed the [zero-cost workflow](../docs/quratulain-zero-cost-ai-workflow.md) for local coding assistance. Claude reported that work-checker passed 38/38 tests and practice-questions passed 29/29 in its sandbox. Its separate book connectivity check failed.
+
+- **Allowed** — I observed git status --short run automatically.
+- **Ask first** — I approved git rev-parse --show-toplevel. I review edits, installs, deployments and migrations before approving them.
+- **Never** — Agents must not handle secret values or commit, tag or push. OpenCode automatically rejected git push --help. This checked one command pattern. Other restrictions remain untested.
+
+Before marking Step 00 complete, I will review the linked lessons for the checks I initially missed and record what I read. I will verify the remaining project access and Git history checks. I will use GitHub Desktop myself for the commit `step-00: readiness check`, tag `step-00-done` and push to my fork.
+
+## Personal reflection
+
+I learned to run CMD commands and install packages and software. Using free tiers so far has made me excited to finish this project.  
+At first, I could barely follow the hackathon instructions. Sharing the documentation and working through one unfamiliar command or test at a time helped me understand what I was doing.  
+Next, I want to learn how to build and test my first MCP server on my own. I can’t wait to see the finished Stockroom app in action, and I hope to win the hackathon.
