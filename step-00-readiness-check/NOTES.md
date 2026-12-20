@@ -21,9 +21,9 @@ PowerShell blocked the unsigned npm and npx scripts. I used `npm.cmd` and `npx.c
 | --- | --- | --- |
 | 1. Git and GitHub | PASS | Step 00 §1 and my Git output. I reviewed the diff manually. Commit dd5af8a (step-00: readiness check) and annotated tag step-00-done were pushed; the remote commit and tag target were verified. |
 | 2. Terminal | PASS (OpenCode) | Step 00 §2 and my terminal output. Node.js v24.24.0, npm 11.21.3, Git 2.56.1.windows.2 and Cloudflare CLI 1.1.0 verified. The environment variable test passed. |
-| 3. Reading TypeScript | Yes, after practice | Step 00 §3 and guided examples. The integer validator rejects 2.5 before fetch. I practised predicting the exact message, including the HTTP status. |
+| 3. Reading TypeScript | Yes, after practice | I reviewed lessons 14.4 and 14.5 and completed their quizzes with final scores of 3/3 and 4/4. I learned schema validation, integer constraints and the difference between schema and business rules. |
 | 4. HTTP, JSON and APIs | Yes | Step 00 §4 and the GitHub API response. I found 200 OK, application/json with UTF-8 encoding, and main as the default branch. A missing repository would return 404. |
-| 5. SQL basics | Yes, after practice | Step 00 §5 and guided examples. The filter removes order 12 before grouping. Karachi Foods has sales of 500. orders.customer_id references customers.id. |
+| 5. SQL basics | Yes, after practice | I reviewed lessons 19.2 and 19.3 and completed their quizzes with final scores of 8/8 and 8/8. I learned primary and foreign keys, JOIN, WHERE, GROUP BY, SUM and SQL equality comparisons. |
 | 6. Keeping secrets safe | Yes | Step 00 §6 and the .gitignore rules. Local secrets belong in .dev.vars. I use placeholders in .dev.vars.example and rotate exposed keys immediately. |
 | 7. Working with Claude | Partial | Step 00 §7 and the official zero-cost workflow. Five Claude skills installed. Claude ran work-checker (38/38 passed) and practice-questions (29/29 passed) in its sandbox. Remote Streamable HTTP deployment model identified. Claude could read project context but could not access my Windows folder. OpenCode local repository access verified. Claude-specific requirements remain unverified. |
 
