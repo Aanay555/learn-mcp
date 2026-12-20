@@ -19,13 +19,13 @@ PowerShell blocked the unsigned npm and npx scripts. I used `npm.cmd` and `npx.c
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Pending | Step 00 §1 and my Git output. I verified the fork remotes and branch. I still need to review the diff, describe the change, commit, tag, push and verify both on GitHub. |
-| 2. Terminal | Yes, using OpenCode | Step 00 §2 and my terminal output. STOCKROOM_ENV printed dev in the original PowerShell session and was blank in a separately opened window because I set it only for that process. |
+| 1. Git and GitHub | PASS | Step 00 §1 and my Git output. I reviewed the diff manually. Commit dd5af8a (step-00: readiness check) and annotated tag step-00-done were pushed; the remote commit and tag target were verified. |
+| 2. Terminal | PASS (OpenCode) | Step 00 §2 and my terminal output. Node.js v24.24.0, npm 11.21.3, Git 2.56.1.windows.2 and Cloudflare CLI 1.1.0 verified. The environment variable test passed. |
 | 3. Reading TypeScript | Yes, after practice | Step 00 §3 and guided examples. The integer validator rejects 2.5 before fetch. I practised predicting the exact message, including the HTTP status. |
 | 4. HTTP, JSON and APIs | Yes | Step 00 §4 and the GitHub API response. I found 200 OK, application/json with UTF-8 encoding, and main as the default branch. A missing repository would return 404. |
 | 5. SQL basics | Yes, after practice | Step 00 §5 and guided examples. The filter removes order 12 before grouping. Karachi Foods has sales of 500. orders.customer_id references customers.id. |
 | 6. Keeping secrets safe | Yes | Step 00 §6 and the .gitignore rules. Local secrets belong in .dev.vars. I use placeholders in .dev.vars.example and rotate exposed keys immediately. |
-| 7. Working with Claude | Partial | Step 00 §7 and the zero-cost workflow excerpts. Claude proposed a plan and explained its access. I invoked build-mcp-server and identified remote Streamable HTTP. Claude could read project context but could not access my Windows folder. OpenCode handled local work. Final history review is pending. |
+| 7. Working with Claude | Partial | Step 00 §7 and the official zero-cost workflow. Five Claude skills installed. Claude ran work-checker (38/38 passed) and practice-questions (29/29 passed) in its sandbox. Remote Streamable HTTP deployment model identified. Claude could read project context but could not access my Windows folder. OpenCode local repository access verified. Claude-specific requirements remain unverified. |
 
 ## Agent permissions and evidence
 
@@ -35,7 +35,7 @@ I followed the [zero-cost workflow](../docs/quratulain-zero-cost-ai-workflow.md)
 - **Ask first** — I approved git rev-parse --show-toplevel. I review edits, installs, deployments and migrations before approving them.
 - **Never** — Agents must not handle secret values or commit, tag or push. OpenCode automatically rejected git push --help. This checked one command pattern. Other restrictions remain untested.
 
-Before marking Step 00 complete, I will review the linked lessons for the checks I initially missed and record what I read. I will verify the remaining project access and Git history checks. I will use GitHub Desktop myself for the commit `step-00: readiness check`, tag `step-00-done` and push to my fork.
+I manually reviewed the changes, committed NOTES.md, created the step-00-done tag and pushed both to my GitHub fork. I verified that the remote tag points to commit dd5af8a. The remaining items are reviewing the linked lessons for initially missed checks and confirming the outstanding Claude-specific requirements under the zero-cost workflow.
 
 ## Personal reflection
 
